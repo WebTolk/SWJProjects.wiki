@@ -5,10 +5,12 @@ A project is any downloadable digital product to which versioning is applicable 
 
 ## Creating a project
 To create a project, go to the menu in the `admin panel - Components - SW JProjects - Projects`. Click `create`.
+
 <img width="1906" height="1079" alt="image" src="https://github.com/user-attachments/assets/558d2d21-a4a6-4208-95b1-713c672cb2e3" />
 
 ## SW JProjects Project Settings
-<img width="1904" height="1039" alt="image" src="https://github.com/user-attachments/assets/a536b187-a5bd-4ee8-b9b3-c5aecd3c513a" />
+![SW JProjects Project Settings](https://github.com/user-attachments/assets/a536b187-a5bd-4ee8-b9b3-c5aecd3c513a)
+
 **Title** The title of the project is visible to users of the site. The name of your digital product.
 **Element** - The element is the system name of the project in the SW JProejcts component, a kind of alias analog in Joomla. It must be unique for each project. 
 **Alias** - is a regular alias in Joomla, which is used to build the SEF URL of a web page.
@@ -16,7 +18,7 @@ To create a project, go to the menu in the `admin panel - Components - SW JProje
 **Id** - After saving, the Project Id will be visible here.
 **Category** - The main category in which the project will be located. The alias of this category can be in the SEF URL of the project.
 **Additional categories** - You can assign an unlimited number of additional categories to a project by creating thematic collections from projects or combining them according to any other logic. For example, your project is a Joomla plugin and is in the main category "plugins". And an additional category can be "For Joomla 5" or "CRM", etc.
-**Published** - Project status: published, unpublished, in the trash. An unpublished project is not visible to site users, does not get into the XML sitemap, and the update server and Changelog URLs are disabled for it..Any access to the project will cause error 404.
+**Published** - Project status: published, unpublished, in the trash. An unpublished project is not visible to site users, does not get into the XML sitemap, and the update server and Changelog URLs are disabled for it. Any access to the project will cause error 404.
 **Project visibility** - This parameter allows you to set the visibility of the project for the frontend. Creating a private project. Similar to the status of the publication. It is necessary in cases where you want to use the update server and the Xangelog URL for the project, but you do not want users to be able to download this extension on their own. For example, this is a companion extension that is installed as a dependency for the main one, but has its own update server.
 **Layout** - You can create your own HTML layouts for project pages and specify your own individual settings for each project. The project-specific settings override the general settings.
 ### Tab "Content"
@@ -27,6 +29,7 @@ There is a full description in the editor field, you can use content plugins in 
 ### Tab "Payment"
 This tab indicates a paid digital product or a free one. 
 <img width="1906" height="1079" alt="image" src="https://github.com/user-attachments/assets/1dfba7c9-c8a5-4c42-8816-f4f99fba5656" />
+
 **Download type** - Possible values: paid, free. If the product is paid, then you can download it only using a valid license key. The key is created for the client in the Keys section.
 **Purchase link** - Specify an absolute or relative link where you can make a payment for your digital product. This can be either a link to an online store on your own site, or a link to third-party services. The link will be shown instead of the "download" button. The link will be shown only if the "paid download type" is selected.
 **Price** - Specify the cost of your digital product. You can also specify the currency here. This value is displayed the same for all languages of the site if you have a multilingual site.
@@ -35,8 +38,8 @@ This tab indicates a paid digital product or a free one.
 #### Update Server settings for Joomla extensions
 If your project is an extension for Joomla, use this section. If not, leave it blank. 
 <img width="1344" height="767" alt="image" src="https://github.com/user-attachments/assets/dd3768eb-fc29-497c-bdf9-22a357e69688" />
-Here you can choose the type of your Joomla extension:
 
+Here you can choose the type of your Joomla extension:
 * component
 * file
 * language
@@ -98,7 +101,6 @@ Here you can specify images for the project.
 **Icon** - A small image displayed in the list of projects and on the project page.
 **Cover** - In the default template, this image is used only for Open Graph tags, the image meta tag. However, you can also use it in your design in your template.
 **Gallery** - All screenshots necessary for the project are uploaded here: interface, installation screens, work result, etc.
-Specifying images in the project.
 
 <img width="1582" height="899" alt="Specifying images in the project" src="https://github.com/user-attachments/assets/87d3959c-8c9e-4833-8a1e-5ab10f65f6be" />
 Specifying images in the project
