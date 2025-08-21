@@ -90,16 +90,16 @@ In this tab, you can specify all external links for the project:
 
 ### Tab "Relations"
 In this tab for a project, you can specify a link to an external project or an internal one. This may be a link to the library that your Joomla extension depends on, a link to a framework, a service, and so on. For example, you can specify here a link to a third-party developer's GitHub repository or a site where you can download/buy an extension, component, etc. If the project is "internal" - located in your SW JProjects, then select it from the drop-down list.
-<img width="1586" height="899" alt="image" src="https://github.com/user-attachments/assets/0055eeb1-7726-4100-b352-660c0074a631" />
+![Relations tab](https://github.com/user-attachments/assets/0055eeb1-7726-4100-b352-660c0074a631)
 
 ### Tab "Images"
 ![images for the project](https://github.com/user-attachments/assets/71a81764-53de-4c51-ace4-79c6d49e8b94)
 
 Here you can specify images for the project.
 
-**Icon** - A small image displayed in the list of projects and on the project page.
-**Cover** - In the default template, this image is used only for Open Graph tags, the image meta tag. However, you can also use it in your design in your template.
-**Gallery** - All screenshots necessary for the project are uploaded here: interface, installation screens, work result, etc.
+* **Icon** - A small image displayed in the list of projects and on the project page.
+* **Cover** - In the default template, this image is used only for Open Graph tags, the image meta tag. However, you can also use it in your design in your template.
+* **Gallery** - All screenshots necessary for the project are uploaded here: interface, installation screens, work result, etc.
 
 ![Specifying images in the project](https://github.com/user-attachments/assets/87d3959c-8c9e-4833-8a1e-5ab10f65f6be)
 Specifying images in the project
@@ -110,10 +110,10 @@ Screenshot of the SW JProjects project on the Cassiopeia Joomla 5 template
 ### Tab "Metadata"
 This tab contains the parameters necessary for SEO (search engine optimization) of your project.
 
-**Header** - This is the `<title>` tag of the page. If the field is not filled in, the <title> tag of the project page contains the project name. But you can make the title more informative, for example: "Download the plugin PLUGIN NAME for Joomla 5 for free." 
-**Description** - This is the `meta-description` tag of the project page. There should be a brief description of the project for search engines. Data from the `meta-description` is involved in creating a snippet of the search results.
-**Keywords** - This is the `meta-keywords` tag. Some search engines still take this tag into account, although, for example, Google announced that it did not use this tag back in 2009.
-**Indexing** - The parameter controls page indexing by adding the noindex and nofollow tags to the page body. 
-**Image** - Image for the image meta tag.
+* **Header** - This is the `<title>` tag of the page. If the field is not filled in, the <title> tag of the project page contains the project name. But you can make the title more informative, for example: "Download the plugin PLUGIN NAME for Joomla 5 for free." 
+* **Description** - This is the `meta-description` tag of the project page. There should be a brief description of the project for search engines. Data from the `meta-description` is involved in creating a snippet of the search results.
+* **Keywords** - This is the `meta-keywords` tag. Some search engines still take this tag into account, although, for example, Google announced that it did not use this tag back in 2009.
+* **Indexing** - The parameter controls page indexing by adding the noindex and nofollow tags to the page body. 
+* **Image** - Image for the image meta tag.
 
 ![SEO settings for project](https://github.com/user-attachments/assets/b26ddd18-c993-4d0d-a038-e25e235217d5)
