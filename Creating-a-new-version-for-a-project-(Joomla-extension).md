@@ -59,6 +59,7 @@ It is advisable to fill in a list of changes for each version. It will allow you
 Starting with the 4th branch, Joomla has the ability to view the list of changes directly in the admin panel immediately before updating the extension. And also in the list of all installed extensions.
 
 https://github.com/user-attachments/assets/624167bf-cd35-47f8-bbaa-067a3900a6aa
+
 According to the documentation Adding changelog to your manifest file Joomla assumes the following types of changes:
 
 * security: Any security issues that have been fixed
