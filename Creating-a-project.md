@@ -10,16 +10,16 @@ To create a project, go to the menu in the `admin panel - Components - SW JProje
 ## SW JProjects Project Settings
 ![SW JProjects Project Settings](https://github.com/user-attachments/assets/a536b187-a5bd-4ee8-b9b3-c5aecd3c513a)
 
-**Title** The title of the project is visible to users of the site. The name of your digital product.
-**Element** - The element is the system name of the project in the SW JProejcts component, a kind of alias analog in Joomla. It must be unique for each project. 
-**Alias** - is a regular alias in Joomla, which is used to build the SEF URL of a web page.
-**Content, Payment, Joomla, etc.** - Component settings tabs.
-**Id** - After saving, the Project Id will be visible here.
-**Category** - The main category in which the project will be located. The alias of this category can be in the SEF URL of the project.
-**Additional categories** - You can assign an unlimited number of additional categories to a project by creating thematic collections from projects or combining them according to any other logic. For example, your project is a Joomla plugin and is in the main category "plugins". And an additional category can be "For Joomla 5" or "CRM", etc.
-**Published** - Project status: published, unpublished, in the trash. An unpublished project is not visible to site users, does not get into the XML sitemap, and the update server and Changelog URLs are disabled for it. Any access to the project will cause error 404.
-**Project visibility** - This parameter allows you to set the visibility of the project for the frontend. Creating a private project. Similar to the status of the publication. It is necessary in cases where you want to use the update server and the Xangelog URL for the project, but you do not want users to be able to download this extension on their own. For example, this is a companion extension that is installed as a dependency for the main one, but has its own update server.
-**Layout** - You can create your own HTML layouts for project pages and specify your own individual settings for each project. The project-specific settings override the general settings.
+* **Title** The title of the project is visible to users of the site. The name of your digital product.
+* **Element** - The element is the system name of the project in the SW JProejcts component, a kind of alias analog in Joomla. It must be unique for each project. 
+* **Alias** - is a regular alias in Joomla, which is used to build the SEF URL of a web page.
+* **Content, Payment, Joomla, etc.** - Component settings tabs.
+* **Id** - After saving, the Project Id will be visible here.
+* **Category** - The main category in which the project will be located. The alias of this category can be in the SEF URL of the project.
+* **Additional categories** - You can assign an unlimited number of additional categories to a project by creating thematic collections from projects or combining them according to any other logic. For example, your project is a Joomla plugin and is in the main category "plugins". And an additional category can be "For Joomla 5" or "CRM", etc.
+* **Published** - Project status: published, unpublished, in the trash. An unpublished project is not visible to site users, does not get into the XML sitemap, and the update server and Changelog URLs are disabled for it. Any access to the project will cause error 404.
+* **Project visibility** - This parameter allows you to set the visibility of the project for the frontend. Creating a private project. Similar to the status of the publication. It is necessary in cases where you want to use the update server and the Xangelog URL for the project, but you do not want users to be able to download this extension on their own. For example, this is a companion extension that is installed as a dependency for the main one, but has its own update server.
+* **Layout** - You can create your own HTML layouts for project pages and specify your own individual settings for each project. The project-specific settings override the general settings.
 ### Tab "Content"
 The "Content" tab contains a brief and complete description of the digital product. HTML cannot be used in the short description, and Joomla content plugins do not process this field either.
 
