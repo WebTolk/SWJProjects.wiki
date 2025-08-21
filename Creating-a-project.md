@@ -29,9 +29,9 @@ There is a full description in the editor field, you can use content plugins in 
 This tab indicates a paid digital product or a free one. 
 ![payment tab in Joomla SW JProject component](https://github.com/user-attachments/assets/1dfba7c9-c8a5-4c42-8816-f4f99fba5656)
 
-**Download type** - Possible values: paid, free. If the product is paid, then you can download it only using a valid license key. The key is created for the client in the Keys section.
-**Purchase link** - Specify an absolute or relative link where you can make a payment for your digital product. This can be either a link to an online store on your own site, or a link to third-party services. The link will be shown instead of the "download" button. The link will be shown only if the "paid download type" is selected.
-**Price** - Specify the cost of your digital product. You can also specify the currency here. This value is displayed the same for all languages of the site if you have a multilingual site.
+* **Download type** - Possible values: paid, free. If the product is paid, then you can download it only using a valid license key. The key is created for the client in the Keys section.
+* **Purchase link** - Specify an absolute or relative link where you can make a payment for your digital product. This can be either a link to an online store on your own site, or a link to third-party services. The link will be shown instead of the "download" button. The link will be shown only if the "paid download type" is selected.
+* **Price** - Specify the cost of your digital product. You can also specify the currency here. This value is displayed the same for all languages of the site if you have a multilingual site.
 
 ### Joomla tab
 #### Update Server settings for Joomla extensions
